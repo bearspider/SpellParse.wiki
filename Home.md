@@ -2,7 +2,7 @@ Welcome to the SpellParse wiki!
 
 # Load Log File
 Load will parse an entire log and generate spell counts.  Click the "Load" button and select your eqlog_charname_server.txt file.
-
+![](https://husker.plzitass.com/images/SpellParse-Monitor.png)
 #Monitor Log File
 Monitor will only check for new writes for spells.  If you do not have a Log File selected already, clicking Monitor will prompt you to select an eqlog_charname_server.txt file.
 
